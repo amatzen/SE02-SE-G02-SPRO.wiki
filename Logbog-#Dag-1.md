@@ -2,7 +2,7 @@
 Tirsdag d. 9/2-2021 
 
 MSTeams, Zoom, Discord & Overflow
-
+ 
 # Dagens fokuspunkter
 - Projektrapporten ✔️ 
 - Afholde et møde med vejlederen ✔️ 
