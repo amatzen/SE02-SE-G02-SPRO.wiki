@@ -1,0 +1,1 @@
+Finished = ✔️ Almost finished = (✔️) Not finished = ❌
