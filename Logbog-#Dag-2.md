@@ -9,9 +9,9 @@ Discord
 * Korrigere gruppekontrakt ✔️
   - Roller ✔️
   - Team Role Circle ✔️
-- Lav "poster" og evt. find frem til problemformulering (✔️)
-- Starte på problemtræ
-- Start på problemanalyse
+* Lav "poster" og evt. find frem til problemformulering (✔️)
+* Starte på problemtræ
+* Start på problemanalyse
 
 
 # Gruppe Logbog
