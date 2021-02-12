@@ -1,5 +1,5 @@
 # Sted og Dato
-Fredag d. 12-2-2021
+Fredag d. 12/2-2021
 
 Discord
 
