@@ -10,7 +10,7 @@ Discord
   - Roller ✔️
   - Team Role Circle ✔️
 * Lav "poster" og evt. find frem til problemformulering (✔️)
-* Starte på problemtræ
+* Starte på problemtræ ✔️
 * Start på problemanalyse
 
 # Gruppe Logbog
