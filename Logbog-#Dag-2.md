@@ -13,7 +13,6 @@ Discord
 * Starte på problemtræ
 * Start på problemanalyse
 
-
 # Gruppe Logbog
 Gruppen har i dag fået svar på de individuelle Belbin resultater, og har ud fra dette genevalueret gruppemedlemmernes roller i projektet. De personlige styrker/svagheder samt bidrag og opgavepræferencer er bleven skrevet ind i google docs, og ligger dermed tilgængeligt for alle gruppens medlemmer. Gruppen har desuden startet på posterdesignet i Figma, og har udfyld de relevante felter som der nu er styr på (heriblandt metodeafsnittet). I slutningen af gruppemødet er der bleven startet på problemtræet, hvor gruppen igen valgte at gøre brug af vektorgrafikredigeringsværktøjet, Figma.
 
