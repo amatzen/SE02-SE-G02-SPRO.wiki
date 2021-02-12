@@ -21,3 +21,4 @@ Gruppen har i dag fået svar på de individuelle Belbin resultater, og har ud fr
 - Figma er valgt til at designe gruppens poster og problemtræ
 - Esben beholder sin rolle som organisator
 - Alexander beholder sin rolle som ordstyrer
+- Berkan beholder sin rolle som logbogskriver
