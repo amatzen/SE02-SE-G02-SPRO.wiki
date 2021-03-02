@@ -4,10 +4,10 @@
 MSTeams og Discord
 
 # Dagens fokuspunkter
-- Inceptionsdokumentet
-- Vejleder og virksomhedsmøde
-- Evaluering af mødet
-- Poster/inceptionsdokument
+- Inceptionsdokumentet✔️
+- Vejleder og virksomhedsmøde✔️
+- Evaluering af mødet✔️
+- Poster/inceptionsdokument✔️
 
 # Gruppe Logbog
 ## Resume
