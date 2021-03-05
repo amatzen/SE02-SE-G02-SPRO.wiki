@@ -1,6 +1,5 @@
 # Sted og Dato
-26/2
-
+26/2-2021
 Hjemme hos ashvikan
 
 # Dagens fokuspunkter
