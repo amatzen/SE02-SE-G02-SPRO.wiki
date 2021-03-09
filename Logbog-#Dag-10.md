@@ -7,7 +7,7 @@ Discord & MSTeams
 - Domænediagrammer✔️
 - Møde med vejleder✔️
 - JavaFX design af Figma prototyper✔️
-- Git(pull request osv)✔️
+- Git(pull requests osv)✔️
 
 # Gruppe Logbog
 Gruppen har i dag lavet et domænediagram før gruppemødet med vejlederen, hvor agendaen og de spørgsmål som gruppen havde er bleven diskuteret. Dernæst er gruppen delt op i to hvor nogle sørgede for at kode, og andre stod for at designe i JavaFX. Hen imod slutningen af dagen, er der bleven diskutere om gruppen ville designe diverse prototyper fra Figma gennem JavaFX eller Angular, og der er bleven aftalt at hvert gruppemedlem tænker over dette. I slutningen af dagen har gruppen eksperimenteret med Gits push og pull.
