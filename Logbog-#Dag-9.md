@@ -5,7 +5,7 @@ Discord
 
 # Dagens fokuspunkter
 - Ressourcer(✔️)
-- Prototyoe af et management system  over Figma✔️
+- Prototype af et management system  over Figma✔️
 - Sætte den endelige rapport op i Overleaf(✔️)
 
 # Gruppe Logbog
