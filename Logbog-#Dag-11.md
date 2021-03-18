@@ -13,3 +13,4 @@ Gruppen har i dag haft et møde over Zoom med to reviewers fra hver forskellige 
 
 # Bemærkninger
 - Gruppen har ud fra feedback fra vejlederen besluttet at anvende JavaFX og hermed ikke Angular
+- Gruppen har aftalt at der til torsdag gives lektier ud til gruppemedlemerne. Disse lektier kan findes på GitKraken, og er meget VIGTIG, da inceptiondokumentet skal afleveres på fredag.
