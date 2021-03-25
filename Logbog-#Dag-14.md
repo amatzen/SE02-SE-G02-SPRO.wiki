@@ -13,13 +13,11 @@ Discord
 Gruppen har i dag arbejdet med design, analyse og implementering. Herunder med JavaFX ud fra Figma prototyper, og med brugsmønstre samt med en smule backend.
 
 ## Fællesarbejde
-**Berkan og Daniel:** Færdiggjort deres design. (Virksomheder og programmer)
+**Berkan & Daniel:** Færdiggjort deres design. (Virksomheder og programmer)
 
-**Esben og Ashvikan**: Færdiggjort brugsmønstre.
+**Esben & Ashvikan**: Færdiggjort brugsmønstre.
 
 **Alexander:** Arbejdet på backend
-
-**Jasan:** 
 
 # Bemærkninger
 - Ashikan møder kl. 9
