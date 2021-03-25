@@ -14,10 +14,14 @@ Gruppen har i dag arbejdet med design, analyse og implementering. Herunder med J
 
 ## Fællesarbejde
 **Berkan og Daniel:** Færdiggjort deres design. (Virksomheder og programmer)
+
 **Esben og Ashvikan**: Færdiggjort brugsmønstre.
-Alexander: Arbejdet på backend
-Jasan: 
+
+**Alexander:** Arbejdet på backend
+
+**Jasan:** 
 
 # Bemærkninger
 - Ashikan møder kl. 9
 - Gruppen mødes i 15 min før OL til en kort briefing (Alexander)
+- Ingen aftaler er lavet for påskeferien, det er dog helt fint at gruppemedlemmerne arbejder med enkelte områder af projektet
