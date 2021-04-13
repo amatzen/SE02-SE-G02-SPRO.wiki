@@ -4,11 +4,11 @@
 Discord og MSTeams
 
 # Dagens fokuspunkter
-- Scrum møde
-- Vejledermøde
-- JavaFX design fix
-- Klasser til javaFX componenterne
-- Persmissionsystem ()
+- Scrum møde✔️
+- Vejledermøde✔️
+- JavaFX design fix✔️
+- Klasser til javaFX componenterne✔️
+- Persmissionsystem (✔️)
 
 # Gruppe Logbog
 ## Resume
@@ -17,6 +17,8 @@ Gruppen har idag afholdt både et scrum- og vejledermøde. Senere på dagen er d
 ## Individuelt arbejde
 - **Alexander:** Alexander har i dag hovedsageligt arbejdet med et permissionsystem
 - **Ashvikan, Berkan, Daniel, Esben, & Jasan:** Har arbejdet med JavaFX delen
+- **Esben og Jasan:** Routing
+- **Berkan:** Auth
 
 # Bemærkninger
 - Hertil skal gruppen aflevere første udkast af rapport og kode 
